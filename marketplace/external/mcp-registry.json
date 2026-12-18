@@ -362,6 +362,52 @@
       "liveState": "catalog-only",
       "installable": false,
       "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "MCP registry",
+      "id": "tana",
+      "name": "Tana",
+      "note": "Discover Tana as a candidate for a workspace connection. Per-user OAuth and tool review are required before activation.",
+      "kind": "mcp",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "market": "external",
+      "shelf": "mcp",
+      "published": true,
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
+    },
+    {
+      "source": "spine-catalog",
+      "category": "MCP registry",
+      "id": "superhuman-docs",
+      "name": "Superhuman Docs",
+      "note": "Discover Superhuman Docs as a candidate for a workspace connection. Per-user OAuth and tool review are required before activation.",
+      "kind": "mcp",
+      "routes": [],
+      "availability": "not_available_yet",
+      "liveRead": false,
+      "market": "external",
+      "shelf": "mcp",
+      "published": true,
+      "connected": false,
+      "profiles": [
+        "development",
+        "customer_zero",
+        "external"
+      ],
+      "liveState": "catalog-only",
+      "installable": false,
+      "evidenceLevel": 1
     }
   ]
 }

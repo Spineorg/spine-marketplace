@@ -21,13 +21,13 @@
         "stable"
       ],
       "counts": {
-        "total": 1083,
+        "total": 1085,
         "internal": 194,
-        "external": 889,
+        "external": 891,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 18,
+          "mcp": 20,
           "provider": 20,
           "model": 465,
           "service": 5,
@@ -53,7 +53,7 @@
           "Scheduling": 7,
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
-          "MCP registry": 15,
+          "MCP registry": 17,
           "AI providers": 20,
           "AI models": 465,
           "Project infrastructure": 21,
@@ -95,13 +95,13 @@
         "stable"
       ],
       "counts": {
-        "total": 1082,
+        "total": 1084,
         "internal": 193,
-        "external": 889,
+        "external": 891,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 17,
+          "mcp": 19,
           "provider": 20,
           "model": 465,
           "service": 5,
@@ -127,7 +127,7 @@
           "Scheduling": 7,
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
-          "MCP registry": 15,
+          "MCP registry": 17,
           "AI providers": 20,
           "AI models": 465,
           "Project infrastructure": 21,
@@ -168,13 +168,13 @@
         "stable"
       ],
       "counts": {
-        "total": 1082,
+        "total": 1084,
         "internal": 193,
-        "external": 889,
+        "external": 891,
         "byKind": {
           "plugin": 18,
           "connector": 380,
-          "mcp": 17,
+          "mcp": 19,
           "provider": 20,
           "model": 465,
           "service": 5,
@@ -200,7 +200,7 @@
           "Scheduling": 7,
           "Marketing automation and email": 22,
           "Content, CMS and design": 16,
-          "MCP registry": 15,
+          "MCP registry": 17,
           "AI providers": 20,
           "AI models": 465,
           "Project infrastructure": 21,
@@ -233,8 +233,8 @@
     }
   ],
   "counts": {
-    "development": 1083,
-    "customer_zero": 1082,
-    "external": 1082
+    "development": 1085,
+    "customer_zero": 1084,
+    "external": 1084
   }
 }

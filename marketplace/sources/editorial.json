@@ -1227,6 +1227,18 @@
     "stripe-mcp": "mcp-stripe",
     "playwright-mcp": "mcp-playwright"
   },
+  "mcpListings": [
+    {
+      "id": "tana",
+      "name": "Tana",
+      "note": "Discover Tana as a candidate for a workspace connection. Per-user OAuth and tool review are required before activation."
+    },
+    {
+      "id": "superhuman-docs",
+      "name": "Superhuman Docs",
+      "note": "Discover Superhuman Docs as a candidate for a workspace connection. Per-user OAuth and tool review are required before activation."
+    }
+  ],
   "internalGroups": [
     {
       "id": "core",

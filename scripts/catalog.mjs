@@ -37,6 +37,17 @@ const { shelves: appShelves, remaining: remainingApps } = buildAppShelves(editor
 const [coreApps, composioApps, ...specialtyApps] = appShelves;
 const hostAliases = new Map(Object.entries(editorial.hostAliases));
 const mcpLegacyIds = new Map(Object.entries(editorial.mcpLegacyIds));
+const gatewayMcpListings = gateway.external.mcpServers.map(({ id, ...server }) => ({
+  ...server,
+  id: mcpLegacyIds.get(id) ?? id, platformId: id, kind: "mcp", source: "platform-gateway",
+  note: "Third-party MCP listing awaiting tenant registration and authorization.",
+}));
+const gatewayMcpIds = new Set(gatewayMcpListings.map(({ id }) => id));
+const editorialMcpListings = editorial.mcpListings
+  .filter(({ id }) => !gatewayMcpIds.has(id))
+  .map((listing) => ({
+    ...listing, kind: "mcp", routes: [], availability: "not_available_yet", liveRead: false,
+  }));
 
 const external = [
   {
@@ -55,11 +66,7 @@ const external = [
   composioApps,
   {
     id: "mcp", name: "MCP registry", file: "mcp-registry",
-    packages: gateway.external.mcpServers.map(({ id, ...server }) => ({
-      ...server,
-      id: mcpLegacyIds.get(id) ?? id, platformId: id, kind: "mcp", source: "platform-gateway",
-      note: "Third-party MCP listing awaiting tenant registration and authorization.",
-    })),
+    packages: [...gatewayMcpListings, ...editorialMcpListings],
   },
   {
     ...providerShelf,
