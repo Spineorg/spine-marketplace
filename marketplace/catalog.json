@@ -18,20 +18,20 @@
   },
   "provenance": {
     "algorithm": "sha256",
-    "catalogChecksum": "sha256:8f8a0f7b5df3aba664b6b790e5e0da913e6af520e31d5b1d95813490b2428813",
+    "catalogChecksum": "sha256:09ad2ed1c2d2d7a16e9ce0f0d3278972ebd949f26780afc2a501d593f1657a34",
     "gatewaySource": "https://gateway.spineworkspace.com/api/v1/connectors/catalog",
     "mcpRevision": "f9cd42b622a6b75c3e6a73a72c94dbff0c18e7ce",
     "artifacts": {
-      "external": "sha256:144b53c4021f78dace9c44c79d607e5d194360d4bd574cb09c31a267e2a9a3e9",
+      "external": "sha256:ceb274f074450a2d8abc72730f463d1d4748f877c101d954b111550b422ce2f8",
       "internal": "sha256:c684fb29eeea5a0566804e85d0e945540f6c2912d4e6d2f85dcec62cd2695dbe",
       "distribution": "sha256:8ffc55f919849af5724a492435c482251ec0e202a0fe3e45cd696ea282176aea",
       "domainPacks": "sha256:4e2cada384da1f3f43b1f79b02159dd6b60170d8470154aab201a7cfdccb6a49",
       "claudeMarketplace": "sha256:36121526a780af9e6e11a7051672f23789f0361e3c001db9dc4d9c15a2c13b33",
-      "profilesIndex": "sha256:1b9310ae259b3a67c909547e7070e6184c413842f42c8244375e712062e1ec5b",
-      "profilesDevelopment": "sha256:d00351e6026d23147a7fe7a913ecc03c34fa20ad812fb04374ac7e0e8877a991",
-      "profilesCustomerZero": "sha256:acf697356f3bbefde401366755bb1eaee1ba73ec47e625aa6ae4b5801acc0e36",
-      "profilesExternal": "sha256:b25f5c36181388b80b415db1f9926d48edad8eef0f3ffff68c72db08cb0e9785",
-      "liveStatus": "sha256:306c5a1060333f6aad4f49b0775a985193754818865051bb28294169b6d903d5",
+      "profilesIndex": "sha256:468bf296ea1de7057a1094a1f3b80f5546ecfb6b642aa2e59dd0e3ca62cd7079",
+      "profilesDevelopment": "sha256:a9aa679e40db523f17b8302dadeeed24cd06a6c52e5978480feff718e57f48c1",
+      "profilesCustomerZero": "sha256:e77fa1cfce9cfc83e314b0266022a589949befd612a6c6c62f09c118fcaa1cef",
+      "profilesExternal": "sha256:b9acd424b006b6324535d04ccc396867cba4a39eff6e1bc70d30bcc0d5dadf74",
+      "liveStatus": "sha256:716eeee7b847c179671fc5adb91a76427aa446ea9c7c379437e24c9f16afdf5f",
       "aiProviders": "sha256:aec66abc57c11de0b91c4bd6f1969639a29bcfab015ce2f7575e2facada81c5a",
       "aiModels": "sha256:66b639487bd13a5182fa8a77d43b907ccb68f15ec07f0324d00b8e29be600b64",
       "schema": "sha256:42e50fd22aa8fa761b0a071fb6251feaffa7a7ba93efa1d67905933ad1dc3099"
@@ -51,7 +51,7 @@
     }
   },
   "counts": {
-    "external": 889,
+    "external": 891,
     "internal": 194,
     "distribution": 10,
     "domainPacks": 13,
@@ -59,13 +59,13 @@
     "domainWorkflows": 47,
     "claudePlugins": 381,
     "profiles": {
-      "development": 1083,
-      "customer_zero": 1082,
-      "external": 1082
+      "development": 1085,
+      "customer_zero": 1084,
+      "external": 1084
     },
     "liveStatus": {
       "live": 0,
-      "catalogOnly": 1083,
+      "catalogOnly": 1085,
       "proofsPassed": 9,
       "staleProofs": 0,
       "byProfile": {
